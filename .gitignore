@@ -1,0 +1,16 @@
+node_modules
+dist
+.next
+.parcel-cache
+next-env.d.ts
+*.tsbuildinfo
+AGENTS.md
+**/public/opendaw
+check/tarballs
+check/*/src/app.ts
+check/scripts/studio-check.mjs
+check/vite-yarn/.yarn
+check/vite-yarn/.pnp.cjs
+check/vite-yarn/.pnp.loader.mjs
+check/*/package-lock.json
+check/*/pnpm-lock.yaml

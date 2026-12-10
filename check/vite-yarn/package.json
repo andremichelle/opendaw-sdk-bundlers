@@ -1,0 +1,60 @@
+{
+  "name": "bundlers-vite-yarn",
+  "private": true,
+  "type": "module",
+  "packageManager": "yarn@4.9.2",
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "@opendaw/lib-box": "file:../tarballs/opendaw-lib-box-0.0.107.tgz",
+    "@opendaw/lib-dom": "file:../tarballs/opendaw-lib-dom-0.0.97.tgz",
+    "@opendaw/lib-dsp": "file:../tarballs/opendaw-lib-dsp-0.0.103.tgz",
+    "@opendaw/lib-std": "file:../tarballs/opendaw-lib-std-0.0.90.tgz",
+    "@opendaw/studio-adapters": "file:../tarballs/opendaw-studio-adapters-0.6.0.tgz",
+    "@opendaw/studio-core": "file:../tarballs/opendaw-studio-core-0.5.0.tgz",
+    "@opendaw/studio-core-wasm": "file:../tarballs/opendaw-studio-core-wasm-0.3.0.tgz",
+    "@opendaw/studio-sdk": "file:../tarballs/opendaw-studio-sdk-0.0.192.tgz"
+  },
+  "resolutions": {
+    "@opendaw/lib-box": "file:../tarballs/opendaw-lib-box-0.0.107.tgz",
+    "@opendaw/lib-dawproject": "file:../tarballs/opendaw-lib-dawproject-0.0.88.tgz",
+    "@opendaw/lib-dom": "file:../tarballs/opendaw-lib-dom-0.0.97.tgz",
+    "@opendaw/lib-dsp": "file:../tarballs/opendaw-lib-dsp-0.0.103.tgz",
+    "@opendaw/lib-fusion": "file:../tarballs/opendaw-lib-fusion-0.0.117.tgz",
+    "@opendaw/lib-jsx": "file:../tarballs/opendaw-lib-jsx-0.0.99.tgz",
+    "@opendaw/lib-midi": "file:../tarballs/opendaw-lib-midi-0.0.84.tgz",
+    "@opendaw/lib-runtime": "file:../tarballs/opendaw-lib-runtime-0.0.91.tgz",
+    "@opendaw/lib-std": "file:../tarballs/opendaw-lib-std-0.0.90.tgz",
+    "@opendaw/lib-wasm-worker": "file:../tarballs/opendaw-lib-wasm-worker-0.0.2.tgz",
+    "@opendaw/lib-xml": "file:../tarballs/opendaw-lib-xml-0.0.76.tgz",
+    "@opendaw/stock-plugins": "file:../tarballs/opendaw-stock-plugins-0.0.1.tgz",
+    "@opendaw/studio-adapters": "file:../tarballs/opendaw-studio-adapters-0.6.0.tgz",
+    "@opendaw/studio-boxes": "file:../tarballs/opendaw-studio-boxes-0.0.126.tgz",
+    "@opendaw/studio-core": "file:../tarballs/opendaw-studio-core-0.5.0.tgz",
+    "@opendaw/studio-core-wasm": "file:../tarballs/opendaw-studio-core-wasm-0.3.0.tgz",
+    "@opendaw/studio-enums": "file:../tarballs/opendaw-studio-enums-0.1.16.tgz",
+    "@opendaw/studio-sdk": "file:../tarballs/opendaw-studio-sdk-0.0.192.tgz"
+  },
+  "overrides": {
+    "@opendaw/lib-box": "file:../tarballs/opendaw-lib-box-0.0.107.tgz",
+    "@opendaw/lib-dawproject": "file:../tarballs/opendaw-lib-dawproject-0.0.88.tgz",
+    "@opendaw/lib-dom": "file:../tarballs/opendaw-lib-dom-0.0.97.tgz",
+    "@opendaw/lib-dsp": "file:../tarballs/opendaw-lib-dsp-0.0.103.tgz",
+    "@opendaw/lib-fusion": "file:../tarballs/opendaw-lib-fusion-0.0.117.tgz",
+    "@opendaw/lib-jsx": "file:../tarballs/opendaw-lib-jsx-0.0.99.tgz",
+    "@opendaw/lib-midi": "file:../tarballs/opendaw-lib-midi-0.0.84.tgz",
+    "@opendaw/lib-runtime": "file:../tarballs/opendaw-lib-runtime-0.0.91.tgz",
+    "@opendaw/lib-std": "file:../tarballs/opendaw-lib-std-0.0.90.tgz",
+    "@opendaw/lib-wasm-worker": "file:../tarballs/opendaw-lib-wasm-worker-0.0.2.tgz",
+    "@opendaw/lib-xml": "file:../tarballs/opendaw-lib-xml-0.0.76.tgz",
+    "@opendaw/stock-plugins": "file:../tarballs/opendaw-stock-plugins-0.0.1.tgz",
+    "@opendaw/studio-adapters": "file:../tarballs/opendaw-studio-adapters-0.6.0.tgz",
+    "@opendaw/studio-boxes": "file:../tarballs/opendaw-studio-boxes-0.0.126.tgz",
+    "@opendaw/studio-core": "file:../tarballs/opendaw-studio-core-0.5.0.tgz",
+    "@opendaw/studio-core-wasm": "file:../tarballs/opendaw-studio-core-wasm-0.3.0.tgz",
+    "@opendaw/studio-enums": "file:../tarballs/opendaw-studio-enums-0.1.16.tgz",
+    "@opendaw/studio-sdk": "file:../tarballs/opendaw-studio-sdk-0.0.192.tgz"
+  }
+}
