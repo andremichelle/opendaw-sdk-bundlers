@@ -1,6 +1,7 @@
 {
   "name": "opendaw-sdk-bundlers-check",
   "private": true,
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "scripts": {
     "pack": "node scripts/pack-local.mjs ../../openDAW",

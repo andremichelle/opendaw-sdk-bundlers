@@ -50,3 +50,8 @@ For Next.js take `andremichelle/opendaw-sdk-bundlers/nextjs`. Open the address t
 
 [`check`](check) holds the tests the SDK is released with: the templates with the SDK from npm, and every build tool
 against an SDK built from a local openDAW checkout.
+
+## License
+
+[AGPL v3 (or later)](https://www.gnu.org/licenses/agpl-3.0.txt), like openDAW and the SDK. An app built from a
+template is AGPL too.
