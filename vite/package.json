@@ -9,12 +9,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@opendaw/lib-dom": "^0.0.99",
-    "@opendaw/lib-std": "^0.0.92",
-    "@opendaw/studio-adapters": "^0.7.2",
-    "@opendaw/studio-core": "^0.5.5",
-    "@opendaw/studio-core-wasm": "^0.3.5",
-    "@opendaw/studio-sdk": "^0.1.4"
+    "@opendaw/lib-dom": "^0.0.100",
+    "@opendaw/lib-std": "^0.0.93",
+    "@opendaw/studio-adapters": "^0.7.6",
+    "@opendaw/studio-core": "^0.5.11",
+    "@opendaw/studio-core-wasm": "^0.3.11",
+    "@opendaw/studio-sdk": "^0.1.10"
   },
   "devDependencies": {
     "typescript": "^5.9.0",
