@@ -44,7 +44,7 @@ For Next.js take `andremichelle/opendaw-sdk-bundlers/nextjs`. Open the address t
    tools (webpack, esbuild, Parcel), latency calibration, notifications.
 2. [Migrating to SDK 0.1.0](https://github.com/andremichelle/openDAW/blob/next-release/packages/studio/sdk/MIGRATION.md):
    the stock devices are plugins, their fields are addressed by name.
-3. [Plugin docs](https://dev.opendaw.studio/docs/plugins/): write your own devices.
+3. [Create a plugin](https://opendaw.community/manuals/create-a-plugin): write your own devices.
 
 ## check
 
